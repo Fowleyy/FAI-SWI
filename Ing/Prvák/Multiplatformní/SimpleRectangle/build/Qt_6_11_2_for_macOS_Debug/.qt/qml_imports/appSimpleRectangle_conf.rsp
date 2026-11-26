@@ -1,0 +1,14 @@
+-rootPath
+/Users/jakubseverin/Multiplatformi_Programovani/SimpleRectangle
+-cmake-output
+-output-file
+/Users/jakubseverin/Multiplatformi_Programovani/SimpleRectangle/build/Qt_6_11_2_for_macOS_Debug/.qt/qml_imports/appSimpleRectangle_conf.cmake
+-importPath
+/Users/jakubseverin/Multiplatformi_Programovani/SimpleRectangle/build/Qt_6_11_2_for_macOS_Debug
+-importPath
+/Users/jakubseverin/Multiplatformi_Programovani/SimpleRectangle/build/Qt_6_11_2_for_macOS_Debug/SimpleRectangle
+-importPath
+/Users/jakubseverin/Qt/6.11.2/macos/qml
+-qrcFiles
+/Users/jakubseverin/Multiplatformi_Programovani/SimpleRectangle/build/Qt_6_11_2_for_macOS_Debug/.qt/rcc/qmake_SimpleRectangle.qrc
+/Users/jakubseverin/Multiplatformi_Programovani/SimpleRectangle/build/Qt_6_11_2_for_macOS_Debug/.qt/rcc/appSimpleRectangle_raw_qml_0.qrc

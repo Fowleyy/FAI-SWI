@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_appSimpleRectangle_FILE /Users/jakubseverin/Multiplatformi_Programovani/SimpleRectangle/build/Qt_6_11_2_for_macOS_Debug/appSimpleRectangle.app/Contents/MacOS/appSimpleRectangle)
+set(__QT_DEPLOY_TARGET_appSimpleRectangle_TYPE EXECUTABLE)

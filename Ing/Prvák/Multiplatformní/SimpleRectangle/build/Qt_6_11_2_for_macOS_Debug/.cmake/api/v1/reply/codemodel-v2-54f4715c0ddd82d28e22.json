@@ -1,0 +1,223 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-af56845c8eaecdb3f040.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "SimpleRectangle",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-0b35761c0a4a94a1930f.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-3e68b4f683308765705e.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-fe86fc4556514bfabc5f.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-bbb52f7da5e0d09dffa2.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-93692e9e1a8d3b662aa1.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSimpleRectangle::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSimpleRectangle-Debug-54bb859ab9dc57a1a331.json",
+					"name" : "appSimpleRectangle",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSimpleRectangle_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSimpleRectangle_autogen-Debug-ee9c8438f5cb0fb006c3.json",
+					"name" : "appSimpleRectangle_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSimpleRectangle_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSimpleRectangle_autogen_timestamp_deps-Debug-628d1cf82244b3f04868.json",
+					"name" : "appSimpleRectangle_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSimpleRectangle_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSimpleRectangle_copy_qml-Debug-5644ed793427aac3ed4b.json",
+					"name" : "appSimpleRectangle_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSimpleRectangle_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSimpleRectangle_copy_res-Debug-656b2f4058f388503e77.json",
+					"name" : "appSimpleRectangle_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSimpleRectangle_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSimpleRectangle_qmlimportscan-Debug-6f357a53167ba43c2b3f.json",
+					"name" : "appSimpleRectangle_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSimpleRectangle_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSimpleRectangle_qmllint-Debug-53cd7d670edfe5c2d945.json",
+					"name" : "appSimpleRectangle_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSimpleRectangle_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSimpleRectangle_qmllint_json-Debug-5955bab83f88ab169666.json",
+					"name" : "appSimpleRectangle_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSimpleRectangle_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSimpleRectangle_qmllint_module-Debug-2de3d380c973ded05a90.json",
+					"name" : "appSimpleRectangle_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appSimpleRectangle_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appSimpleRectangle_qmltyperegistration-Debug-3f5f7a046a63f2c398b7.json",
+					"name" : "appSimpleRectangle_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clean_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clean_qml_context_properties-Debug-d7fe80bc869be9c17e3b.json",
+					"name" : "clean_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dump_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dump_qml_context_properties-Debug-374bd90aed75fca986b3.json",
+					"name" : "dump_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_qmlls_build_ini_file-Debug-a6ba859412782af51c3b.json",
+					"name" : "generate_qmlls_build_ini_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appSimpleRectangle_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appSimpleRectangle_aotstats_target-Debug-f0b435aa3d37ef5cefa1.json",
+					"name" : "module_appSimpleRectangle_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/jakubseverin/Multiplatformi_Programovani/SimpleRectangle/build/Qt_6_11_2_for_macOS_Debug",
+		"source" : "/Users/jakubseverin/Multiplatformi_Programovani/SimpleRectangle"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
