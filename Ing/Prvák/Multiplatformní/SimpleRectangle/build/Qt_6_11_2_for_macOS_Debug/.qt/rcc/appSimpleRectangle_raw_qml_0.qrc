@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/SimpleRectangle/">
+    <file alias="Main.qml">/Users/jakubseverin/Multiplatformi_Programovani/SimpleRectangle/Main.qml</file>
+  </qresource>
+</RCC>
+

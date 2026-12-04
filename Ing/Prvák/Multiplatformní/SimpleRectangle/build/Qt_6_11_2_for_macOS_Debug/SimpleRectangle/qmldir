@@ -1,0 +1,6 @@
+module SimpleRectangle
+typeinfo appSimpleRectangle.qmltypes
+prefer :/qt/qml/SimpleRectangle/
+Main 254.0 Main.qml
+depends QtQuick
+

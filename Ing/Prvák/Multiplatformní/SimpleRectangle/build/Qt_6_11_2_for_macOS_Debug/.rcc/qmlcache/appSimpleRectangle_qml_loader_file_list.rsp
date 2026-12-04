@@ -1,0 +1,5 @@
+--resource
+/Users/jakubseverin/Multiplatformi_Programovani/SimpleRectangle/build/Qt_6_11_2_for_macOS_Debug/.qt/rcc/qmake_SimpleRectangle.qrc
+--resource
+/Users/jakubseverin/Multiplatformi_Programovani/SimpleRectangle/build/Qt_6_11_2_for_macOS_Debug/.qt/rcc/appSimpleRectangle_raw_qml_0.qrc
+/qt/qml/SimpleRectangle/Main.qml

@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/SimpleRectangle">
+    <file alias="qmldir">/Users/jakubseverin/Multiplatformi_Programovani/SimpleRectangle/build/Qt_6_11_2_for_macOS_Debug/SimpleRectangle/qmldir</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,16 @@
+--bare
+-I
+/Users/jakubseverin/Multiplatformi_Programovani/SimpleRectangle/build/Qt_6_11_2_for_macOS_Debug
+-I
+/Users/jakubseverin/Multiplatformi_Programovani/SimpleRectangle/build/Qt_6_11_2_for_macOS_Debug/SimpleRectangle
+-I
+/Users/jakubseverin/Multiplatformi_Programovani/SimpleRectangle/build/Qt_6_11_2_for_macOS_Debug
+-I
+/Users/jakubseverin/Qt/6.11.2/macos/qml
+--resource
+/Users/jakubseverin/Multiplatformi_Programovani/SimpleRectangle/build/Qt_6_11_2_for_macOS_Debug/.qt/rcc/qmake_SimpleRectangle.qrc
+--resource
+/Users/jakubseverin/Multiplatformi_Programovani/SimpleRectangle/build/Qt_6_11_2_for_macOS_Debug/.qt/rcc/appSimpleRectangle_raw_qml_0.qrc
+/Users/jakubseverin/Multiplatformi_Programovani/SimpleRectangle/Main.qml
+--json
+/Users/jakubseverin/Multiplatformi_Programovani/SimpleRectangle/build/Qt_6_11_2_for_macOS_Debug/appSimpleRectangle_qmllint.json
