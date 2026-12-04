@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 Archive - Circuits</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span>F1</span> ARCHIVE
+        </div>
+
+        <nav>
+            <a href="index.html">Races</a>
+            <a href="circuits.html" class="active">Circuits</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="page-heading">
+            <div>
+                <p class="subtitle">FORMULA 1 DATABASE</p>
+                <h1>Race Circuits</h1>
+                <p class="description">
+                    Explore Formula 1 racing circuits around the world.
+                </p>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span>Total Circuits</span>
+                <h2 id="totalCircuits">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Countries</span>
+                <h2 id="totalCountries">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Total Laps</span>
+                <h2 id="totalLaps">0</h2>
+            </div>
+        </section>
+
+        <section class="circuits-section">
+            <div class="section-heading">
+                <h2>All Circuits</h2>
+                <span id="circuitCount">0 circuits</span>
+            </div>
+
+            <div id="circuitsList" class="circuits-grid">
+                <p class="loading">Loading circuits...</p>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <div class="pagination-info">
+                    <label for="pageSize">Circuits per page:</label>
+
+                    <select id="pageSize">
+                        <option value="5">5</option>
+                        <option value="10">10</option>
+                        <option value="20">20</option>
+                    </select>
+
+                    <span id="paginationInfo">Page 1 of 1</span>
+                </div>
+
+                <div class="pagination-buttons">
+                    <button id="prevPageBtn" class="secondary-btn">
+                        Previous
+                    </button>
+
+                    <div id="pageNumbers"></div>
+
+                    <button id="nextPageBtn" class="secondary-btn">
+                        Next
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>FORMULA 1 ARCHIVE © 2026</p>
+        <p>Semester Project - Advanced Database Systems</p>
+    </footer>
+
+    <script src="circuits.js"></script>
+</body>
+</html>

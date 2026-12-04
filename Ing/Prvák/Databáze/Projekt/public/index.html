@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formula 1 Archive</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span>F1</span> ARCHIVE
+        </div>
+
+        <nav>
+            <a href="/" id="racesNav" class="active">Races</a>
+            <a href="/circuits.html" id="circuitsNav">Circuits</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="page-heading">
+            <div>
+                <p class="subtitle">FORMULA 1 DATABASE</p>
+                <h1>Race Archive</h1>
+                <p class="description">
+                    Explore Formula 1 races, results and circuits.
+                </p>
+            </div>
+
+            <button id="newRaceBtn" class="primary-btn">
+                + New Race
+            </button>
+        </section>
+
+        <section class="toolbar">
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search races, drivers..."
+                >
+
+                <button id="searchBtn">Search</button>
+            </div>
+
+            <button id="resetBtn" class="secondary-btn">
+                Show All
+            </button>
+        </section>
+
+        <div class="filters">
+            <div class="filter-group">
+                <label for="seasonFilter">Season</label>
+                <select id="seasonFilter">
+                    <option value="">All seasons</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="circuitFilter">Circuit</label>
+                <select id="circuitFilter">
+                    <option value="">All circuits</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="sortFilter">Sort by</label>
+                <select id="sortFilter">
+                    <option value="date-desc">Date – newest first</option>
+                    <option value="date-asc">Date – oldest first</option>
+                    <option value="name-asc">Race name – A to Z</option>
+                    <option value="name-desc">Race name – Z to A</option>
+                    <option value="winner-asc">Winner – A to Z</option>
+                </select>
+            </div>
+
+            <button id="clearFiltersBtn" class="secondary-btn">
+                Clear filters
+            </button>
+        </div>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span>Total Races</span>
+                <h2 id="totalRaces">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Seasons</span>
+                <h2 id="totalSeasons">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Circuits</span>
+                <h2 id="totalCircuits">0</h2>
+            </div>
+        </section>
+
+        <section class="races-section">
+            <div class="section-heading">
+                <h2>All Races</h2>
+                <span id="raceCount">0 races</span>
+            </div>
+
+            <div id="racesList" class="races-list">
+                <p class="loading">Loading races...</p>
+            </div>
+
+            <div class="pagination">
+                <div class="pagination-info">
+                    <label for="pageSize">Races per page:</label>
+                    <select id="pageSize">
+                        <option value="5">5</option>
+                        <option value="10">10</option>
+                        <option value="20">20</option>
+                    </select>
+
+                    <span id="paginationInfo">Page 1 of 1</span>
+                </div>
+
+                <div class="pagination-buttons">
+                    <button id="prevPageBtn" class="secondary-btn">
+                        Previous
+                    </button>
+
+                    <div id="pageNumbers"></div>
+
+                    <button id="nextPageBtn" class="secondary-btn">
+                        Next
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>FORMULA 1 ARCHIVE © 2026</p>
+        <p>Semester Project - Advanced Database Systems</p>
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
