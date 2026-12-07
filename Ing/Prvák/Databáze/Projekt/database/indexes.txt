@@ -1,0 +1,12 @@
+use Formula1Archive
+
+db.races.createIndex({
+  name: "text",
+  winner: "text",
+  pole_position: "text",
+  fastest_lap: "text",
+  description: "text"
+})
+
+db.races.createIndex({ race_id: 1 }, { unique: true })
+db.circuits.createIndex({ circuit_id: 1 }, { unique: true })

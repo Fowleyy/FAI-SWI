@@ -1,0 +1,328 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Details</title>
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f5;
+            color: #26352f;
+        }
+
+        header {
+            background: #102b22;
+            color: white;
+            padding: 25px 40px;
+        }
+
+        header h1 { margin: 0 0 8px; }
+        header p { margin: 0; color: #c5d7ce; }
+
+        main {
+            max-width: 850px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 22px;
+            margin: 20px 0;
+            border-radius: 7px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .card h2 {
+            margin-top: 0;
+            color: #16734e;
+        }
+
+        .detail {
+            display: grid;
+            grid-template-columns: 150px 1fr;
+            gap: 10px;
+            margin: 12px 0;
+        }
+
+        .detail strong { color: #52665b; }
+
+        button {
+            padding: 11px 20px;
+            border: 0;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+            margin-right: 8px;
+        }
+
+        .edit { background: #16845a; }
+        .delete { background: #bd493c; }
+        .edit:hover { background: #116c48; }
+        .delete:hover { background: #a4382e; }
+
+        a { color: #16734e; }
+
+        #message {
+            color: #bd493c;
+            margin: 15px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 11px;
+            border-bottom: 1px solid #e5eae7;
+        }
+
+        th { background: #dcece3; }
+
+        @media (max-width: 600px) {
+            header { padding: 20px; }
+            .detail { grid-template-columns: 1fr; gap: 3px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>University Courses</h1>
+    <p>Course details and enrolled students</p>
+</header>
+
+<main>
+
+    <p><a href="index.html">← Back to all courses</a></p>
+
+    <div id="message">Loading course...</div>
+
+    <section class="card">
+        <h2>Course</h2>
+        <div id="courseDetails">Loading...</div>
+    </section>
+
+    <section class="card">
+        <h2>Enrolled students</h2>
+        <div id="studentDetails">Loading students...</div>
+    </section>
+
+    <button class="edit" id="editButton">Edit course</button>
+    <button class="delete" id="deleteButton">Delete course</button>
+
+</main>
+
+<script>
+    // Read the course ID from the page address
+    const id = new URLSearchParams(window.location.search).get("id");
+
+    let currentCourse = null;
+
+    function showMessage(message) {
+        document.getElementById("message").textContent = message;
+    }
+
+    function addDetail(container, label, value) {
+        const row = document.createElement("div");
+        row.className = "detail";
+
+        const title = document.createElement("strong");
+        title.textContent = label;
+
+        const content = document.createElement("span");
+        content.textContent = value ?? "";
+
+        row.appendChild(title);
+        row.appendChild(content);
+        container.appendChild(row);
+    }
+
+    // Display the course information
+    function showCourse(course) {
+        const container = document.getElementById("courseDetails");
+        container.innerHTML = "";
+
+        addDetail(container, "Course ID", course.course_id);
+        addDetail(container, "Name", course.name);
+        addDetail(container, "Credits", course.credits);
+        addDetail(container, "Teacher", course.teacher);
+        addDetail(container, "Department", course.department);
+        addDetail(container, "Description", course.description);
+    }
+
+    // Display students enrolled in this course
+    function showStudents(students) {
+        const container = document.getElementById("studentDetails");
+        container.innerHTML = "";
+
+        if (students.length === 0) {
+            container.textContent = "No students enrolled in this course.";
+            return;
+        }
+
+        const table = document.createElement("table");
+        const thead = document.createElement("thead");
+        const headerRow = document.createElement("tr");
+
+        ["Student ID", "Name", "Semester", "Grade"].forEach(label => {
+            const th = document.createElement("th");
+            th.textContent = label;
+            headerRow.appendChild(th);
+        });
+
+        thead.appendChild(headerRow);
+        table.appendChild(thead);
+
+        const tbody = document.createElement("tbody");
+
+        students.forEach(item => {
+            const row = document.createElement("tr");
+
+            [item.student_id, item.name, item.semester, item.grade]
+                .forEach(value => {
+                    const td = document.createElement("td");
+                    td.textContent = value ?? "";
+                    row.appendChild(td);
+                });
+
+            tbody.appendChild(row);
+        });
+
+        table.appendChild(tbody);
+        container.appendChild(table);
+    }
+
+    // Load the course and its related students
+    async function loadDetails() {
+        if (!id) {
+            showMessage("No course ID was provided.");
+            return;
+        }
+
+        try {
+            // First request: get the course
+            const response = await fetch(
+                "/courses/" + encodeURIComponent(id)
+            );
+
+            if (response.status === 404) {
+                showMessage("Course " + id + " not found.");
+                return;
+            }
+
+            if (!response.ok) {
+                showMessage("Could not load course (status " + response.status + ")");
+                return;
+            }
+
+            const course = await response.json();
+            currentCourse = course;
+
+            showMessage("");
+            showCourse(course);
+
+            // Second step: find students enrolled in this course
+            const studentsResponse = await fetch("/students");
+
+            if (!studentsResponse.ok) {
+                document.getElementById("studentDetails").textContent =
+                    "Could not load students.";
+                return;
+            }
+
+            const allStudents = await studentsResponse.json();
+
+            // Get each student's enrollments and keep matching course IDs
+            const enrollmentLists = await Promise.all(
+                allStudents.map(async student => {
+                    const response = await fetch(
+                        "/students/" +
+                        encodeURIComponent(student.student_id) +
+                        "/enrollments"
+                    );
+
+                    if (!response.ok) return [];
+
+                    return await response.json();
+                })
+            );
+
+            const enrolled = [];
+
+            allStudents.forEach((student, index) => {
+                enrollmentLists[index].forEach(enrollment => {
+                    if (enrollment.course_id === course.course_id) {
+                        enrolled.push({
+                            student_id: student.student_id,
+                            name: student.name,
+                            semester: enrollment.semester,
+                            grade: enrollment.grade
+                        });
+                    }
+                });
+            });
+
+            showStudents(enrolled);
+
+        } catch (error) {
+            console.error(error);
+            showMessage(
+                "The API is not running. Start it with: node --env-file=.env server.js"
+            );
+        }
+    }
+
+    // Open the edit form
+    document.getElementById("editButton").addEventListener("click", () => {
+        window.location.href =
+            "form.html?id=" + encodeURIComponent(id);
+    });
+
+    // Delete the course
+    async function deleteCourse() {
+        if (!confirm("Delete course " + id + "? This cannot be undone.")) {
+            return;
+        }
+
+        try {
+            const response = await fetch(
+                "/courses/" + encodeURIComponent(id),
+                { method: "DELETE" }
+            );
+
+            const result = await response.json();
+
+            if (!response.ok) {
+                showMessage(
+                    result.error || "Could not delete course (status " + response.status + ")"
+                );
+                return;
+            }
+
+            window.location.href = "index.html";
+
+        } catch (error) {
+            console.error(error);
+            showMessage("Could not connect to the API.");
+        }
+    }
+
+    document.getElementById("deleteButton")
+        .addEventListener("click", deleteCourse);
+
+    // Load details when the page opens
+    loadDetails();
+</script>
+
+</body>
+</html>

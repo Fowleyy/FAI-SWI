@@ -1,0 +1,1824 @@
+[{
+  "_id": {
+    "$oid": "6b095c0fb474df394fcda7ea"
+  },
+  "race_id": 1,
+  "name": "Bahrain Grand Prix",
+  "season": 2024,
+  "date": {
+    "$date": "2024-03-02T00:00:00.000Z"
+  },
+  "winner": "Max Verstappen",
+  "pole_position": "Max Verstappen",
+  "fastest_lap": "Max Verstappen",
+  "circuit_id": "BAH",
+  "description": "The opening race of the 2024 Formula One season."
+},
+{
+  "_id": {
+    "$oid": "6b095c0fb474df394fcda7eb"
+  },
+  "race_id": 2,
+  "name": "Saudi Arabian Grand Prix",
+  "season": 2024,
+  "date": {
+    "$date": "2024-03-09T00:00:00.000Z"
+  },
+  "winner": "Max Verstappen",
+  "pole_position": "Max Verstappen",
+  "fastest_lap": "Charles Leclerc",
+  "circuit_id": "SAU",
+  "description": "A night race held on the Jeddah Corniche street circuit."
+},
+{
+  "_id": {
+    "$oid": "6b095c0fb474df394fcda7ec"
+  },
+  "race_id": 3,
+  "name": "Australian Grand Prix",
+  "season": 2024,
+  "date": {
+    "$date": "2024-03-24T00:00:00.000Z"
+  },
+  "winner": "Carlos Sainz",
+  "pole_position": "Max Verstappen",
+  "fastest_lap": "Charles Leclerc",
+  "circuit_id": "AUS",
+  "description": "Carlos Sainz won the race after Verstappen retired."
+},
+{
+  "_id": {
+    "$oid": "6b095c0fb474df394fcda7ed"
+  },
+  "race_id": 4,
+  "name": "Japanese Grand Prix",
+  "season": 2024,
+  "date": {
+    "$date": "2024-04-07T00:00:00.000Z"
+  },
+  "winner": "Max Verstappen",
+  "pole_position": "Max Verstappen",
+  "fastest_lap": "Max Verstappen",
+  "circuit_id": "JPN",
+  "description": "The Japanese Grand Prix held at the Suzuka circuit."
+},
+{
+  "_id": {
+    "$oid": "6b095c0fb474df394fcda7ee"
+  },
+  "race_id": 5,
+  "name": "Chinese Grand Prix",
+  "season": 2024,
+  "date": {
+    "$date": "2024-04-21T00:00:00.000Z"
+  },
+  "winner": "Max Verstappen",
+  "pole_position": "Max Verstappen",
+  "fastest_lap": "Fernando Alonso",
+  "circuit_id": "CHN",
+  "description": "The Chinese Grand Prix returned to the Formula One calendar."
+},
+{
+  "_id": {
+    "$oid": "6b09688dc824bccf22740f70"
+  },
+  "race_id": 6,
+  "circuit_id": "MIA",
+  "date": {
+    "$date": "2024-05-05T00:00:00.000Z"
+  },
+  "description": "Lando Norris secured his first Formula One victory in Miami.",
+  "fastest_lap": "Oscar Piastri",
+  "name": "Miami Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2024,
+  "winner": "Lando Norris"
+},
+{
+  "_id": {
+    "$oid": "6b09688dc824bccf22740f71"
+  },
+  "race_id": 7,
+  "circuit_id": "IMO",
+  "date": {
+    "$date": "2024-05-19T00:00:00.000Z"
+  },
+  "description": "Max Verstappen won a close race at Imola.",
+  "fastest_lap": "George Russell",
+  "name": "Emilia Romagna Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2024,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b09688dc824bccf22740f72"
+  },
+  "race_id": 8,
+  "circuit_id": "MON",
+  "date": {
+    "$date": "2024-05-26T00:00:00.000Z"
+  },
+  "description": "Charles Leclerc won his home race in Monaco.",
+  "fastest_lap": "Lewis Hamilton",
+  "name": "Monaco Grand Prix",
+  "pole_position": "Charles Leclerc",
+  "season": 2024,
+  "winner": "Charles Leclerc"
+},
+{
+  "_id": {
+    "$oid": "6b09688dc824bccf22740f73"
+  },
+  "race_id": 9,
+  "circuit_id": "CAN",
+  "date": {
+    "$date": "2024-06-09T00:00:00.000Z"
+  },
+  "description": "Max Verstappen won a wet and unpredictable Canadian Grand Prix.",
+  "fastest_lap": "Lewis Hamilton",
+  "name": "Canadian Grand Prix",
+  "pole_position": "George Russell",
+  "season": 2024,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b09688dc824bccf22740f74"
+  },
+  "race_id": 10,
+  "circuit_id": "ESP",
+  "date": {
+    "$date": "2024-06-23T00:00:00.000Z"
+  },
+  "description": "Max Verstappen won the Spanish Grand Prix ahead of Lando Norris.",
+  "fastest_lap": "Lando Norris",
+  "name": "Spanish Grand Prix",
+  "pole_position": "Lando Norris",
+  "season": 2024,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b09688dc824bccf22740f75"
+  },
+  "race_id": 11,
+  "circuit_id": "AUT",
+  "date": {
+    "$date": "2024-06-30T00:00:00.000Z"
+  },
+  "description": "George Russell took victory after a late battle between Verstappen and Norris.",
+  "fastest_lap": "Fernando Alonso",
+  "name": "Austrian Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2024,
+  "winner": "George Russell"
+},
+{
+  "_id": {
+    "$oid": "6b09688dc824bccf22740f76"
+  },
+  "race_id": 12,
+  "circuit_id": "GBR",
+  "date": {
+    "$date": "2024-07-07T00:00:00.000Z"
+  },
+  "description": "Lewis Hamilton won his home race at Silverstone.",
+  "fastest_lap": "Carlos Sainz",
+  "name": "British Grand Prix",
+  "pole_position": "George Russell",
+  "season": 2024,
+  "winner": "Lewis Hamilton"
+},
+{
+  "_id": {
+    "$oid": "6b09688dc824bccf22740f77"
+  },
+  "race_id": 13,
+  "circuit_id": "HUN",
+  "date": {
+    "$date": "2024-07-21T00:00:00.000Z"
+  },
+  "description": "Oscar Piastri achieved his first Formula One race victory.",
+  "fastest_lap": "George Russell",
+  "name": "Hungarian Grand Prix",
+  "pole_position": "Lando Norris",
+  "season": 2024,
+  "winner": "Oscar Piastri"
+},
+{
+  "_id": {
+    "$oid": "6b09688dc824bccf22740f78"
+  },
+  "race_id": 14,
+  "circuit_id": "BEL",
+  "date": {
+    "$date": "2024-07-28T00:00:00.000Z"
+  },
+  "description": "Lewis Hamilton was classified as the winner after the race.",
+  "fastest_lap": "Sergio Perez",
+  "name": "Belgian Grand Prix",
+  "pole_position": "Charles Leclerc",
+  "season": 2024,
+  "winner": "Lewis Hamilton"
+},
+{
+  "_id": {
+    "$oid": "6b09688dc824bccf22740f79"
+  },
+  "race_id": 15,
+  "circuit_id": "NED",
+  "date": {
+    "$date": "2024-08-25T00:00:00.000Z"
+  },
+  "description": "Lando Norris won at Zandvoort with a comfortable margin.",
+  "fastest_lap": "Lando Norris",
+  "name": "Dutch Grand Prix",
+  "pole_position": "Lando Norris",
+  "season": 2024,
+  "winner": "Lando Norris"
+},
+{
+  "_id": {
+    "$oid": "6b09688dc824bccf22740f7a"
+  },
+  "race_id": 16,
+  "circuit_id": "ITA",
+  "date": {
+    "$date": "2024-09-01T00:00:00.000Z"
+  },
+  "description": "Charles Leclerc won the Italian Grand Prix for Ferrari.",
+  "fastest_lap": "Lando Norris",
+  "name": "Italian Grand Prix",
+  "pole_position": "Lando Norris",
+  "season": 2024,
+  "winner": "Charles Leclerc"
+},
+{
+  "_id": {
+    "$oid": "6b09688dc824bccf22740f7b"
+  },
+  "race_id": 17,
+  "circuit_id": "AZE",
+  "date": {
+    "$date": "2024-09-15T00:00:00.000Z"
+  },
+  "description": "Oscar Piastri won after a close battle with Charles Leclerc.",
+  "fastest_lap": "Lando Norris",
+  "name": "Azerbaijan Grand Prix",
+  "pole_position": "Charles Leclerc",
+  "season": 2024,
+  "winner": "Oscar Piastri"
+},
+{
+  "_id": {
+    "$oid": "6b09688dc824bccf22740f7c"
+  },
+  "race_id": 18,
+  "circuit_id": "SIN",
+  "date": {
+    "$date": "2024-09-22T00:00:00.000Z"
+  },
+  "description": "Lando Norris dominated the Singapore night race.",
+  "fastest_lap": "Daniel Ricciardo",
+  "name": "Singapore Grand Prix",
+  "pole_position": "Lando Norris",
+  "season": 2024,
+  "winner": "Lando Norris"
+},
+{
+  "_id": {
+    "$oid": "6b09688dc824bccf22740f7d"
+  },
+  "race_id": 19,
+  "circuit_id": "USA",
+  "date": {
+    "$date": "2024-10-20T00:00:00.000Z"
+  },
+  "description": "Charles Leclerc won the United States Grand Prix in Austin.",
+  "fastest_lap": "Esteban Ocon",
+  "name": "United States Grand Prix",
+  "pole_position": "Lando Norris",
+  "season": 2024,
+  "winner": "Charles Leclerc"
+},
+{
+  "_id": {
+    "$oid": "6b09688dc824bccf22740f7e"
+  },
+  "race_id": 20,
+  "circuit_id": "MEX",
+  "date": {
+    "$date": "2024-10-27T00:00:00.000Z"
+  },
+  "description": "Carlos Sainz won the Mexican Grand Prix.",
+  "fastest_lap": "Charles Leclerc",
+  "name": "Mexico City Grand Prix",
+  "pole_position": "Carlos Sainz",
+  "season": 2024,
+  "winner": "Carlos Sainz"
+},
+{
+  "_id": {
+    "$oid": "6b09688dc824bccf22740f7f"
+  },
+  "race_id": 21,
+  "circuit_id": "BRA",
+  "date": {
+    "$date": "2024-11-03T00:00:00.000Z"
+  },
+  "description": "Max Verstappen won a rain-affected race in São Paulo.",
+  "fastest_lap": "Max Verstappen",
+  "name": "São Paulo Grand Prix",
+  "pole_position": "Lando Norris",
+  "season": 2024,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b09688dc824bccf22740f80"
+  },
+  "race_id": 22,
+  "circuit_id": "LAS",
+  "date": {
+    "$date": "2024-11-23T00:00:00.000Z"
+  },
+  "description": "George Russell won the Las Vegas night race.",
+  "fastest_lap": "Lando Norris",
+  "name": "Las Vegas Grand Prix",
+  "pole_position": "George Russell",
+  "season": 2024,
+  "winner": "George Russell"
+},
+{
+  "_id": {
+    "$oid": "6b09688dc824bccf22740f81"
+  },
+  "race_id": 23,
+  "circuit_id": "QAT",
+  "date": {
+    "$date": "2024-12-01T00:00:00.000Z"
+  },
+  "description": "Max Verstappen won the Qatar Grand Prix.",
+  "fastest_lap": "Lando Norris",
+  "name": "Qatar Grand Prix",
+  "pole_position": "George Russell",
+  "season": 2024,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b09688dc824bccf22740f82"
+  },
+  "race_id": 24,
+  "circuit_id": "UAE",
+  "date": {
+    "$date": "2024-12-08T00:00:00.000Z"
+  },
+  "description": "Lando Norris won the season finale at Yas Marina.",
+  "fastest_lap": "Kevin Magnussen",
+  "name": "Abu Dhabi Grand Prix",
+  "pole_position": "Lando Norris",
+  "season": 2024,
+  "winner": "Lando Norris"
+},
+{
+  "_id": {
+    "$oid": "6b096a7ec824bccf2274137a"
+  },
+  "race_id": 202101,
+  "circuit_id": "BAH",
+  "date": {
+    "$date": "2021-03-28T00:00:00.000Z"
+  },
+  "description": "Bahrain Grand Prix took place at Bahrain International Circuit during the 2021 Formula One season.",
+  "fastest_lap": "Valtteri Bottas",
+  "name": "Bahrain Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2021,
+  "winner": "Lewis Hamilton"
+},
+{
+  "_id": {
+    "$oid": "6b096a7ec824bccf2274137b"
+  },
+  "race_id": 202102,
+  "circuit_id": "IMO",
+  "date": {
+    "$date": "2021-04-18T00:00:00.000Z"
+  },
+  "description": "Emilia Romagna Grand Prix took place at Autodromo Enzo e Dino Ferrari during the 2021 Formula One season.",
+  "fastest_lap": "Lewis Hamilton",
+  "name": "Emilia Romagna Grand Prix",
+  "pole_position": "Lewis Hamilton",
+  "season": 2021,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096a7ec824bccf2274137d"
+  },
+  "race_id": 202103,
+  "circuit_id": "PORTIMAO",
+  "date": {
+    "$date": "2021-05-02T00:00:00.000Z"
+  },
+  "description": "Portuguese Grand Prix took place at Autódromo Internacional do Algarve during the 2021 Formula One season.",
+  "fastest_lap": "Valtteri Bottas",
+  "name": "Portuguese Grand Prix",
+  "pole_position": "Valtteri Bottas",
+  "season": 2021,
+  "winner": "Lewis Hamilton"
+},
+{
+  "_id": {
+    "$oid": "6b096a7ec824bccf2274137e"
+  },
+  "race_id": 202104,
+  "circuit_id": "ESP",
+  "date": {
+    "$date": "2021-05-09T00:00:00.000Z"
+  },
+  "description": "Spanish Grand Prix took place at Circuit de Barcelona-Catalunya during the 2021 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "Spanish Grand Prix",
+  "pole_position": "Lewis Hamilton",
+  "season": 2021,
+  "winner": "Lewis Hamilton"
+},
+{
+  "_id": {
+    "$oid": "6b096a7ec824bccf2274137f"
+  },
+  "race_id": 202105,
+  "circuit_id": "MON",
+  "date": {
+    "$date": "2021-05-23T00:00:00.000Z"
+  },
+  "description": "Monaco Grand Prix took place at Circuit de Monaco during the 2021 Formula One season.",
+  "fastest_lap": "Lewis Hamilton",
+  "name": "Monaco Grand Prix",
+  "pole_position": "Charles Leclerc",
+  "season": 2021,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096a7fc824bccf22741381"
+  },
+  "race_id": 202201,
+  "circuit_id": "BAH",
+  "date": {
+    "$date": "2022-03-20T00:00:00.000Z"
+  },
+  "description": "Bahrain Grand Prix took place at Bahrain International Circuit during the 2022 Formula One season.",
+  "fastest_lap": "Charles Leclerc",
+  "name": "Bahrain Grand Prix",
+  "pole_position": "Charles Leclerc",
+  "season": 2022,
+  "winner": "Charles Leclerc"
+},
+{
+  "_id": {
+    "$oid": "6b096a7fc824bccf22741382"
+  },
+  "race_id": 202202,
+  "circuit_id": "SAU",
+  "date": {
+    "$date": "2022-03-27T00:00:00.000Z"
+  },
+  "description": "Saudi Arabian Grand Prix took place at Jeddah Corniche Circuit during the 2022 Formula One season.",
+  "fastest_lap": "Charles Leclerc",
+  "name": "Saudi Arabian Grand Prix",
+  "pole_position": "Sergio Pérez",
+  "season": 2022,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096a7fc824bccf22741383"
+  },
+  "race_id": 202203,
+  "circuit_id": "AUS",
+  "date": {
+    "$date": "2022-04-10T00:00:00.000Z"
+  },
+  "description": "Australian Grand Prix took place at Albert Park Grand Prix Circuit during the 2022 Formula One season.",
+  "fastest_lap": "Charles Leclerc",
+  "name": "Australian Grand Prix",
+  "pole_position": "Charles Leclerc",
+  "season": 2022,
+  "winner": "Charles Leclerc"
+},
+{
+  "_id": {
+    "$oid": "6b096a7fc824bccf22741384"
+  },
+  "race_id": 202204,
+  "circuit_id": "IMO",
+  "date": {
+    "$date": "2022-04-24T00:00:00.000Z"
+  },
+  "description": "Emilia Romagna Grand Prix took place at Autodromo Enzo e Dino Ferrari during the 2022 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "Emilia Romagna Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2022,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096a7fc824bccf22741385"
+  },
+  "race_id": 202205,
+  "circuit_id": "MIA",
+  "date": {
+    "$date": "2022-05-08T00:00:00.000Z"
+  },
+  "description": "Miami Grand Prix took place at Miami International Autodrome during the 2022 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "Miami Grand Prix",
+  "pole_position": "Charles Leclerc",
+  "season": 2022,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096a7fc824bccf22741386"
+  },
+  "race_id": 202301,
+  "circuit_id": "BAH",
+  "date": {
+    "$date": "2023-03-05T00:00:00.000Z"
+  },
+  "description": "Bahrain Grand Prix took place at Bahrain International Circuit during the 2023 Formula One season.",
+  "fastest_lap": "Guanyu Zhou",
+  "name": "Bahrain Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2023,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096a7fc824bccf22741387"
+  },
+  "race_id": 202302,
+  "circuit_id": "SAU",
+  "date": {
+    "$date": "2023-03-19T00:00:00.000Z"
+  },
+  "description": "Saudi Arabian Grand Prix took place at Jeddah Corniche Circuit during the 2023 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "Saudi Arabian Grand Prix",
+  "pole_position": "Sergio Pérez",
+  "season": 2023,
+  "winner": "Sergio Pérez"
+},
+{
+  "_id": {
+    "$oid": "6b096a7fc824bccf22741388"
+  },
+  "race_id": 202303,
+  "circuit_id": "AUS",
+  "date": {
+    "$date": "2023-04-02T00:00:00.000Z"
+  },
+  "description": "Australian Grand Prix took place at Albert Park Grand Prix Circuit during the 2023 Formula One season.",
+  "fastest_lap": "Sergio Pérez",
+  "name": "Australian Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2023,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096a80c824bccf22741389"
+  },
+  "race_id": 202304,
+  "circuit_id": "AZE",
+  "date": {
+    "$date": "2023-04-30T00:00:00.000Z"
+  },
+  "description": "Azerbaijan Grand Prix took place at Baku City Circuit during the 2023 Formula One season.",
+  "fastest_lap": "George Russell",
+  "name": "Azerbaijan Grand Prix",
+  "pole_position": "Charles Leclerc",
+  "season": 2023,
+  "winner": "Sergio Pérez"
+},
+{
+  "_id": {
+    "$oid": "6b096a80c824bccf2274138a"
+  },
+  "race_id": 202305,
+  "circuit_id": "MIA",
+  "date": {
+    "$date": "2023-05-07T00:00:00.000Z"
+  },
+  "description": "Miami Grand Prix took place at Miami International Autodrome during the 2023 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "Miami Grand Prix",
+  "pole_position": "Sergio Pérez",
+  "season": 2023,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096a80c824bccf2274138c"
+  },
+  "race_id": 202501,
+  "circuit_id": "AUS",
+  "date": {
+    "$date": "2025-03-16T00:00:00.000Z"
+  },
+  "description": "Australian Grand Prix took place at Albert Park Grand Prix Circuit during the 2025 Formula One season.",
+  "fastest_lap": "Lando Norris",
+  "name": "Australian Grand Prix",
+  "pole_position": "Lando Norris",
+  "season": 2025,
+  "winner": "Lando Norris"
+},
+{
+  "_id": {
+    "$oid": "6b096a80c824bccf2274138d"
+  },
+  "race_id": 202502,
+  "circuit_id": "CHN",
+  "date": {
+    "$date": "2025-03-23T00:00:00.000Z"
+  },
+  "description": "Chinese Grand Prix took place at Shanghai International Circuit during the 2025 Formula One season.",
+  "fastest_lap": "Lando Norris",
+  "name": "Chinese Grand Prix",
+  "pole_position": "Oscar Piastri",
+  "season": 2025,
+  "winner": "Oscar Piastri"
+},
+{
+  "_id": {
+    "$oid": "6b096a80c824bccf2274138f"
+  },
+  "race_id": 202503,
+  "circuit_id": "SUZUKA",
+  "date": {
+    "$date": "2025-04-06T00:00:00.000Z"
+  },
+  "description": "Japanese Grand Prix took place at Suzuka Circuit during the 2025 Formula One season.",
+  "fastest_lap": "Andrea Kimi Antonelli",
+  "name": "Japanese Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2025,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096a80c824bccf22741390"
+  },
+  "race_id": 202504,
+  "circuit_id": "BAH",
+  "date": {
+    "$date": "2025-04-13T00:00:00.000Z"
+  },
+  "description": "Bahrain Grand Prix took place at Bahrain International Circuit during the 2025 Formula One season.",
+  "fastest_lap": "Oscar Piastri",
+  "name": "Bahrain Grand Prix",
+  "pole_position": "Oscar Piastri",
+  "season": 2025,
+  "winner": "Oscar Piastri"
+},
+{
+  "_id": {
+    "$oid": "6b096a80c824bccf22741391"
+  },
+  "race_id": 202505,
+  "circuit_id": "SAU",
+  "date": {
+    "$date": "2025-04-20T00:00:00.000Z"
+  },
+  "description": "Saudi Arabian Grand Prix took place at Jeddah Corniche Circuit during the 2025 Formula One season.",
+  "fastest_lap": "Lando Norris",
+  "name": "Saudi Arabian Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2025,
+  "winner": "Oscar Piastri"
+},
+{
+  "_id": {
+    "$oid": "6b096b08c824bccf22741477"
+  },
+  "race_id": 202106,
+  "circuit_id": "AZE",
+  "date": {
+    "$date": "2021-06-06T00:00:00.000Z"
+  },
+  "description": "Azerbaijan Grand Prix took place at Baku City Circuit during the 2021 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "Azerbaijan Grand Prix",
+  "pole_position": "Charles Leclerc",
+  "season": 2021,
+  "winner": "Sergio Pérez"
+},
+{
+  "_id": {
+    "$oid": "6b096b08c824bccf22741479"
+  },
+  "race_id": 202107,
+  "circuit_id": "RICARD",
+  "date": {
+    "$date": "2021-06-20T00:00:00.000Z"
+  },
+  "description": "French Grand Prix took place at Circuit Paul Ricard during the 2021 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "French Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2021,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b08c824bccf2274147a"
+  },
+  "race_id": 202108,
+  "circuit_id": "AUT",
+  "date": {
+    "$date": "2021-06-27T00:00:00.000Z"
+  },
+  "description": "Styrian Grand Prix took place at Red Bull Ring during the 2021 Formula One season.",
+  "fastest_lap": "Lewis Hamilton",
+  "name": "Styrian Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2021,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b08c824bccf2274147c"
+  },
+  "race_id": 202109,
+  "circuit_id": "AUT",
+  "date": {
+    "$date": "2021-07-04T00:00:00.000Z"
+  },
+  "description": "Austrian Grand Prix took place at Red Bull Ring during the 2021 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "Austrian Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2021,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b08c824bccf2274147d"
+  },
+  "race_id": 202110,
+  "circuit_id": "GBR",
+  "date": {
+    "$date": "2021-07-18T00:00:00.000Z"
+  },
+  "description": "British Grand Prix took place at Silverstone Circuit during the 2021 Formula One season.",
+  "fastest_lap": "Sergio Pérez",
+  "name": "British Grand Prix",
+  "pole_position": "Lewis Hamilton",
+  "season": 2021,
+  "winner": "Lewis Hamilton"
+},
+{
+  "_id": {
+    "$oid": "6b096b08c824bccf2274147e"
+  },
+  "race_id": 202111,
+  "circuit_id": "HUN",
+  "date": {
+    "$date": "2021-08-01T00:00:00.000Z"
+  },
+  "description": "Hungarian Grand Prix took place at Hungaroring during the 2021 Formula One season.",
+  "fastest_lap": "Pierre Gasly",
+  "name": "Hungarian Grand Prix",
+  "pole_position": "Lewis Hamilton",
+  "season": 2021,
+  "winner": "Esteban Ocon"
+},
+{
+  "_id": {
+    "$oid": "6b096b08c824bccf2274147f"
+  },
+  "race_id": 202112,
+  "circuit_id": "BEL",
+  "date": {
+    "$date": "2021-08-29T00:00:00.000Z"
+  },
+  "description": "Belgian Grand Prix took place at Circuit de Spa-Francorchamps during the 2021 Formula One season.",
+  "fastest_lap": "Not available",
+  "name": "Belgian Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2021,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b08c824bccf22741482"
+  },
+  "race_id": 202113,
+  "circuit_id": "ZANDVOORT",
+  "date": {
+    "$date": "2021-09-05T00:00:00.000Z"
+  },
+  "description": "Dutch Grand Prix took place at Circuit Park Zandvoort during the 2021 Formula One season.",
+  "fastest_lap": "Lewis Hamilton",
+  "name": "Dutch Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2021,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b08c824bccf22741484"
+  },
+  "race_id": 202114,
+  "circuit_id": "MONZA",
+  "date": {
+    "$date": "2021-09-12T00:00:00.000Z"
+  },
+  "description": "Italian Grand Prix took place at Autodromo Nazionale di Monza during the 2021 Formula One season.",
+  "fastest_lap": "Daniel Ricciardo",
+  "name": "Italian Grand Prix",
+  "pole_position": "Valtteri Bottas",
+  "season": 2021,
+  "winner": "Daniel Ricciardo"
+},
+{
+  "_id": {
+    "$oid": "6b096b08c824bccf22741486"
+  },
+  "race_id": 202115,
+  "circuit_id": "SOCHI",
+  "date": {
+    "$date": "2021-09-26T00:00:00.000Z"
+  },
+  "description": "Russian Grand Prix took place at Sochi Autodrom during the 2021 Formula One season.",
+  "fastest_lap": "Lando Norris",
+  "name": "Russian Grand Prix",
+  "pole_position": "Lando Norris",
+  "season": 2021,
+  "winner": "Lewis Hamilton"
+},
+{
+  "_id": {
+    "$oid": "6b096b08c824bccf22741488"
+  },
+  "race_id": 202116,
+  "circuit_id": "ISTANBUL",
+  "date": {
+    "$date": "2021-10-10T00:00:00.000Z"
+  },
+  "description": "Turkish Grand Prix took place at Istanbul Park during the 2021 Formula One season.",
+  "fastest_lap": "Valtteri Bottas",
+  "name": "Turkish Grand Prix",
+  "pole_position": "Lewis Hamilton",
+  "season": 2021,
+  "winner": "Valtteri Bottas"
+},
+{
+  "_id": {
+    "$oid": "6b096b08c824bccf22741489"
+  },
+  "race_id": 202117,
+  "circuit_id": "USA",
+  "date": {
+    "$date": "2021-10-24T00:00:00.000Z"
+  },
+  "description": "United States Grand Prix took place at Circuit of the Americas during the 2021 Formula One season.",
+  "fastest_lap": "Lewis Hamilton",
+  "name": "United States Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2021,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b09c824bccf2274148a"
+  },
+  "race_id": 202118,
+  "circuit_id": "MEX",
+  "date": {
+    "$date": "2021-11-07T00:00:00.000Z"
+  },
+  "description": "Mexico City Grand Prix took place at Autódromo Hermanos Rodríguez during the 2021 Formula One season.",
+  "fastest_lap": "Valtteri Bottas",
+  "name": "Mexico City Grand Prix",
+  "pole_position": "Valtteri Bottas",
+  "season": 2021,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b09c824bccf2274148b"
+  },
+  "race_id": 202119,
+  "circuit_id": "BRA",
+  "date": {
+    "$date": "2021-11-14T00:00:00.000Z"
+  },
+  "description": "São Paulo Grand Prix took place at Autódromo José Carlos Pace during the 2021 Formula One season.",
+  "fastest_lap": "Sergio Pérez",
+  "name": "São Paulo Grand Prix",
+  "pole_position": "Lewis Hamilton",
+  "season": 2021,
+  "winner": "Lewis Hamilton"
+},
+{
+  "_id": {
+    "$oid": "6b096b09c824bccf2274148d"
+  },
+  "race_id": 202120,
+  "circuit_id": "QAT",
+  "date": {
+    "$date": "2021-11-21T00:00:00.000Z"
+  },
+  "description": "Qatar Grand Prix took place at Lusail International Circuit during the 2021 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "Qatar Grand Prix",
+  "pole_position": "Lewis Hamilton",
+  "season": 2021,
+  "winner": "Lewis Hamilton"
+},
+{
+  "_id": {
+    "$oid": "6b096b09c824bccf2274148e"
+  },
+  "race_id": 202121,
+  "circuit_id": "SAU",
+  "date": {
+    "$date": "2021-12-05T00:00:00.000Z"
+  },
+  "description": "Saudi Arabian Grand Prix took place at Jeddah Corniche Circuit during the 2021 Formula One season.",
+  "fastest_lap": "Lewis Hamilton",
+  "name": "Saudi Arabian Grand Prix",
+  "pole_position": "Lewis Hamilton",
+  "season": 2021,
+  "winner": "Lewis Hamilton"
+},
+{
+  "_id": {
+    "$oid": "6b096b09c824bccf2274148f"
+  },
+  "race_id": 202122,
+  "circuit_id": "UAE",
+  "date": {
+    "$date": "2021-12-12T00:00:00.000Z"
+  },
+  "description": "Abu Dhabi Grand Prix took place at Yas Marina Circuit during the 2021 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "Abu Dhabi Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2021,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b19c824bccf227414a8"
+  },
+  "race_id": 202206,
+  "circuit_id": "ESP",
+  "date": {
+    "$date": "2022-05-22T00:00:00.000Z"
+  },
+  "description": "Spanish Grand Prix took place at Circuit de Barcelona-Catalunya during the 2022 Formula One season.",
+  "fastest_lap": "Sergio Pérez",
+  "name": "Spanish Grand Prix",
+  "pole_position": "Charles Leclerc",
+  "season": 2022,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b19c824bccf227414a9"
+  },
+  "race_id": 202207,
+  "circuit_id": "MON",
+  "date": {
+    "$date": "2022-05-29T00:00:00.000Z"
+  },
+  "description": "Monaco Grand Prix took place at Circuit de Monaco during the 2022 Formula One season.",
+  "fastest_lap": "Lando Norris",
+  "name": "Monaco Grand Prix",
+  "pole_position": "Charles Leclerc",
+  "season": 2022,
+  "winner": "Sergio Pérez"
+},
+{
+  "_id": {
+    "$oid": "6b096b19c824bccf227414aa"
+  },
+  "race_id": 202208,
+  "circuit_id": "AZE",
+  "date": {
+    "$date": "2022-06-12T00:00:00.000Z"
+  },
+  "description": "Azerbaijan Grand Prix took place at Baku City Circuit during the 2022 Formula One season.",
+  "fastest_lap": "Sergio Pérez",
+  "name": "Azerbaijan Grand Prix",
+  "pole_position": "Charles Leclerc",
+  "season": 2022,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b19c824bccf227414ab"
+  },
+  "race_id": 202209,
+  "circuit_id": "CAN",
+  "date": {
+    "$date": "2022-06-19T00:00:00.000Z"
+  },
+  "description": "Canadian Grand Prix took place at Circuit Gilles Villeneuve during the 2022 Formula One season.",
+  "fastest_lap": "Carlos Sainz",
+  "name": "Canadian Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2022,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b19c824bccf227414ac"
+  },
+  "race_id": 202210,
+  "circuit_id": "GBR",
+  "date": {
+    "$date": "2022-07-03T00:00:00.000Z"
+  },
+  "description": "British Grand Prix took place at Silverstone Circuit during the 2022 Formula One season.",
+  "fastest_lap": "Lewis Hamilton",
+  "name": "British Grand Prix",
+  "pole_position": "Carlos Sainz",
+  "season": 2022,
+  "winner": "Carlos Sainz"
+},
+{
+  "_id": {
+    "$oid": "6b096b19c824bccf227414ad"
+  },
+  "race_id": 202211,
+  "circuit_id": "AUT",
+  "date": {
+    "$date": "2022-07-10T00:00:00.000Z"
+  },
+  "description": "Austrian Grand Prix took place at Red Bull Ring during the 2022 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "Austrian Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2022,
+  "winner": "Charles Leclerc"
+},
+{
+  "_id": {
+    "$oid": "6b096b19c824bccf227414ae"
+  },
+  "race_id": 202212,
+  "circuit_id": "RICARD",
+  "date": {
+    "$date": "2022-07-24T00:00:00.000Z"
+  },
+  "description": "French Grand Prix took place at Circuit Paul Ricard during the 2022 Formula One season.",
+  "fastest_lap": "Carlos Sainz",
+  "name": "French Grand Prix",
+  "pole_position": "Charles Leclerc",
+  "season": 2022,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b19c824bccf227414af"
+  },
+  "race_id": 202213,
+  "circuit_id": "HUN",
+  "date": {
+    "$date": "2022-07-31T00:00:00.000Z"
+  },
+  "description": "Hungarian Grand Prix took place at Hungaroring during the 2022 Formula One season.",
+  "fastest_lap": "Lewis Hamilton",
+  "name": "Hungarian Grand Prix",
+  "pole_position": "George Russell",
+  "season": 2022,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b19c824bccf227414b0"
+  },
+  "race_id": 202214,
+  "circuit_id": "BEL",
+  "date": {
+    "$date": "2022-08-28T00:00:00.000Z"
+  },
+  "description": "Belgian Grand Prix took place at Circuit de Spa-Francorchamps during the 2022 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "Belgian Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2022,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b19c824bccf227414b1"
+  },
+  "race_id": 202215,
+  "circuit_id": "ZANDVOORT",
+  "date": {
+    "$date": "2022-09-04T00:00:00.000Z"
+  },
+  "description": "Dutch Grand Prix took place at Circuit Park Zandvoort during the 2022 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "Dutch Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2022,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b19c824bccf227414b2"
+  },
+  "race_id": 202216,
+  "circuit_id": "MONZA",
+  "date": {
+    "$date": "2022-09-11T00:00:00.000Z"
+  },
+  "description": "Italian Grand Prix took place at Autodromo Nazionale di Monza during the 2022 Formula One season.",
+  "fastest_lap": "Sergio Pérez",
+  "name": "Italian Grand Prix",
+  "pole_position": "Charles Leclerc",
+  "season": 2022,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b19c824bccf227414b3"
+  },
+  "race_id": 202217,
+  "circuit_id": "SIN",
+  "date": {
+    "$date": "2022-10-02T00:00:00.000Z"
+  },
+  "description": "Singapore Grand Prix took place at Marina Bay Street Circuit during the 2022 Formula One season.",
+  "fastest_lap": "George Russell",
+  "name": "Singapore Grand Prix",
+  "pole_position": "Charles Leclerc",
+  "season": 2022,
+  "winner": "Sergio Pérez"
+},
+{
+  "_id": {
+    "$oid": "6b096b19c824bccf227414b4"
+  },
+  "race_id": 202218,
+  "circuit_id": "SUZUKA",
+  "date": {
+    "$date": "2022-10-09T00:00:00.000Z"
+  },
+  "description": "Japanese Grand Prix took place at Suzuka Circuit during the 2022 Formula One season.",
+  "fastest_lap": "Guanyu Zhou",
+  "name": "Japanese Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2022,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b19c824bccf227414b5"
+  },
+  "race_id": 202219,
+  "circuit_id": "USA",
+  "date": {
+    "$date": "2022-10-23T00:00:00.000Z"
+  },
+  "description": "United States Grand Prix took place at Circuit of the Americas during the 2022 Formula One season.",
+  "fastest_lap": "George Russell",
+  "name": "United States Grand Prix",
+  "pole_position": "Carlos Sainz",
+  "season": 2022,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b19c824bccf227414b6"
+  },
+  "race_id": 202220,
+  "circuit_id": "MEX",
+  "date": {
+    "$date": "2022-10-30T00:00:00.000Z"
+  },
+  "description": "Mexico City Grand Prix took place at Autódromo Hermanos Rodríguez during the 2022 Formula One season.",
+  "fastest_lap": "George Russell",
+  "name": "Mexico City Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2022,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b19c824bccf227414b7"
+  },
+  "race_id": 202221,
+  "circuit_id": "BRA",
+  "date": {
+    "$date": "2022-11-13T00:00:00.000Z"
+  },
+  "description": "São Paulo Grand Prix took place at Autódromo José Carlos Pace during the 2022 Formula One season.",
+  "fastest_lap": "George Russell",
+  "name": "São Paulo Grand Prix",
+  "pole_position": "Kevin Magnussen",
+  "season": 2022,
+  "winner": "George Russell"
+},
+{
+  "_id": {
+    "$oid": "6b096b19c824bccf227414b8"
+  },
+  "race_id": 202222,
+  "circuit_id": "UAE",
+  "date": {
+    "$date": "2022-11-20T00:00:00.000Z"
+  },
+  "description": "Abu Dhabi Grand Prix took place at Yas Marina Circuit during the 2022 Formula One season.",
+  "fastest_lap": "Lando Norris",
+  "name": "Abu Dhabi Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2022,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b40c824bccf227414e3"
+  },
+  "race_id": 202306,
+  "circuit_id": "MON",
+  "date": {
+    "$date": "2023-05-28T00:00:00.000Z"
+  },
+  "description": "Monaco Grand Prix took place at Circuit de Monaco during the 2023 Formula One season.",
+  "fastest_lap": "Lewis Hamilton",
+  "name": "Monaco Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2023,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b40c824bccf227414e4"
+  },
+  "race_id": 202307,
+  "circuit_id": "ESP",
+  "date": {
+    "$date": "2023-06-04T00:00:00.000Z"
+  },
+  "description": "Spanish Grand Prix took place at Circuit de Barcelona-Catalunya during the 2023 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "Spanish Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2023,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b40c824bccf227414e5"
+  },
+  "race_id": 202308,
+  "circuit_id": "CAN",
+  "date": {
+    "$date": "2023-06-18T00:00:00.000Z"
+  },
+  "description": "Canadian Grand Prix took place at Circuit Gilles Villeneuve during the 2023 Formula One season.",
+  "fastest_lap": "Sergio Pérez",
+  "name": "Canadian Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2023,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b40c824bccf227414e6"
+  },
+  "race_id": 202309,
+  "circuit_id": "AUT",
+  "date": {
+    "$date": "2023-07-02T00:00:00.000Z"
+  },
+  "description": "Austrian Grand Prix took place at Red Bull Ring during the 2023 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "Austrian Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2023,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b40c824bccf227414e7"
+  },
+  "race_id": 202310,
+  "circuit_id": "GBR",
+  "date": {
+    "$date": "2023-07-09T00:00:00.000Z"
+  },
+  "description": "British Grand Prix took place at Silverstone Circuit during the 2023 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "British Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2023,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b40c824bccf227414e8"
+  },
+  "race_id": 202311,
+  "circuit_id": "HUN",
+  "date": {
+    "$date": "2023-07-23T00:00:00.000Z"
+  },
+  "description": "Hungarian Grand Prix took place at Hungaroring during the 2023 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "Hungarian Grand Prix",
+  "pole_position": "Lewis Hamilton",
+  "season": 2023,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b40c824bccf227414e9"
+  },
+  "race_id": 202312,
+  "circuit_id": "BEL",
+  "date": {
+    "$date": "2023-07-30T00:00:00.000Z"
+  },
+  "description": "Belgian Grand Prix took place at Circuit de Spa-Francorchamps during the 2023 Formula One season.",
+  "fastest_lap": "Lewis Hamilton",
+  "name": "Belgian Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2023,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b40c824bccf227414ea"
+  },
+  "race_id": 202313,
+  "circuit_id": "ZANDVOORT",
+  "date": {
+    "$date": "2023-08-27T00:00:00.000Z"
+  },
+  "description": "Dutch Grand Prix took place at Circuit Park Zandvoort during the 2023 Formula One season.",
+  "fastest_lap": "Fernando Alonso",
+  "name": "Dutch Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2023,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b40c824bccf227414eb"
+  },
+  "race_id": 202314,
+  "circuit_id": "MONZA",
+  "date": {
+    "$date": "2023-09-03T00:00:00.000Z"
+  },
+  "description": "Italian Grand Prix took place at Autodromo Nazionale di Monza during the 2023 Formula One season.",
+  "fastest_lap": "Oscar Piastri",
+  "name": "Italian Grand Prix",
+  "pole_position": "Carlos Sainz",
+  "season": 2023,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b40c824bccf227414ec"
+  },
+  "race_id": 202315,
+  "circuit_id": "SIN",
+  "date": {
+    "$date": "2023-09-17T00:00:00.000Z"
+  },
+  "description": "Singapore Grand Prix took place at Marina Bay Street Circuit during the 2023 Formula One season.",
+  "fastest_lap": "Lewis Hamilton",
+  "name": "Singapore Grand Prix",
+  "pole_position": "Carlos Sainz",
+  "season": 2023,
+  "winner": "Carlos Sainz"
+},
+{
+  "_id": {
+    "$oid": "6b096b40c824bccf227414ed"
+  },
+  "race_id": 202316,
+  "circuit_id": "SUZUKA",
+  "date": {
+    "$date": "2023-09-24T00:00:00.000Z"
+  },
+  "description": "Japanese Grand Prix took place at Suzuka Circuit during the 2023 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "Japanese Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2023,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b40c824bccf227414ef"
+  },
+  "race_id": 202317,
+  "circuit_id": "QAT",
+  "date": {
+    "$date": "2023-10-08T00:00:00.000Z"
+  },
+  "description": "Qatar Grand Prix took place at Lusail International Circuit during the 2023 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "Qatar Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2023,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b40c824bccf227414f0"
+  },
+  "race_id": 202318,
+  "circuit_id": "USA",
+  "date": {
+    "$date": "2023-10-22T00:00:00.000Z"
+  },
+  "description": "United States Grand Prix took place at Circuit of the Americas during the 2023 Formula One season.",
+  "fastest_lap": "Yuki Tsunoda",
+  "name": "United States Grand Prix",
+  "pole_position": "Charles Leclerc",
+  "season": 2023,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b40c824bccf227414f1"
+  },
+  "race_id": 202319,
+  "circuit_id": "MEX",
+  "date": {
+    "$date": "2023-10-29T00:00:00.000Z"
+  },
+  "description": "Mexico City Grand Prix took place at Autódromo Hermanos Rodríguez during the 2023 Formula One season.",
+  "fastest_lap": "Lewis Hamilton",
+  "name": "Mexico City Grand Prix",
+  "pole_position": "Charles Leclerc",
+  "season": 2023,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b40c824bccf227414f2"
+  },
+  "race_id": 202320,
+  "circuit_id": "BRA",
+  "date": {
+    "$date": "2023-11-05T00:00:00.000Z"
+  },
+  "description": "São Paulo Grand Prix took place at Autódromo José Carlos Pace during the 2023 Formula One season.",
+  "fastest_lap": "Lando Norris",
+  "name": "São Paulo Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2023,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b40c824bccf227414f4"
+  },
+  "race_id": 202321,
+  "circuit_id": "VEGAS",
+  "date": {
+    "$date": "2023-11-19T00:00:00.000Z"
+  },
+  "description": "Las Vegas Grand Prix took place at Las Vegas Strip Street Circuit during the 2023 Formula One season.",
+  "fastest_lap": "Oscar Piastri",
+  "name": "Las Vegas Grand Prix",
+  "pole_position": "Charles Leclerc",
+  "season": 2023,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b41c824bccf227414f5"
+  },
+  "race_id": 202322,
+  "circuit_id": "UAE",
+  "date": {
+    "$date": "2023-11-26T00:00:00.000Z"
+  },
+  "description": "Abu Dhabi Grand Prix took place at Yas Marina Circuit during the 2023 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "Abu Dhabi Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2023,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b57c824bccf22741534"
+  },
+  "race_id": 202506,
+  "circuit_id": "MIA",
+  "date": {
+    "$date": "2025-05-04T00:00:00.000Z"
+  },
+  "description": "Miami Grand Prix took place at Miami International Autodrome during the 2025 Formula One season.",
+  "fastest_lap": "Lando Norris",
+  "name": "Miami Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2025,
+  "winner": "Oscar Piastri"
+},
+{
+  "_id": {
+    "$oid": "6b096b57c824bccf22741535"
+  },
+  "race_id": 202507,
+  "circuit_id": "IMO",
+  "date": {
+    "$date": "2025-05-18T00:00:00.000Z"
+  },
+  "description": "Emilia Romagna Grand Prix took place at Autodromo Enzo e Dino Ferrari during the 2025 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "Emilia Romagna Grand Prix",
+  "pole_position": "Oscar Piastri",
+  "season": 2025,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b57c824bccf22741536"
+  },
+  "race_id": 202508,
+  "circuit_id": "MON",
+  "date": {
+    "$date": "2025-05-25T00:00:00.000Z"
+  },
+  "description": "Monaco Grand Prix took place at Circuit de Monaco during the 2025 Formula One season.",
+  "fastest_lap": "Lando Norris",
+  "name": "Monaco Grand Prix",
+  "pole_position": "Lando Norris",
+  "season": 2025,
+  "winner": "Lando Norris"
+},
+{
+  "_id": {
+    "$oid": "6b096b57c824bccf22741537"
+  },
+  "race_id": 202509,
+  "circuit_id": "ESP",
+  "date": {
+    "$date": "2025-06-01T00:00:00.000Z"
+  },
+  "description": "Spanish Grand Prix took place at Circuit de Barcelona-Catalunya during the 2025 Formula One season.",
+  "fastest_lap": "Oscar Piastri",
+  "name": "Spanish Grand Prix",
+  "pole_position": "Oscar Piastri",
+  "season": 2025,
+  "winner": "Oscar Piastri"
+},
+{
+  "_id": {
+    "$oid": "6b096b57c824bccf22741538"
+  },
+  "race_id": 202510,
+  "circuit_id": "CAN",
+  "date": {
+    "$date": "2025-06-15T00:00:00.000Z"
+  },
+  "description": "Canadian Grand Prix took place at Circuit Gilles Villeneuve during the 2025 Formula One season.",
+  "fastest_lap": "George Russell",
+  "name": "Canadian Grand Prix",
+  "pole_position": "George Russell",
+  "season": 2025,
+  "winner": "George Russell"
+},
+{
+  "_id": {
+    "$oid": "6b096b57c824bccf22741539"
+  },
+  "race_id": 202511,
+  "circuit_id": "AUT",
+  "date": {
+    "$date": "2025-06-29T00:00:00.000Z"
+  },
+  "description": "Austrian Grand Prix took place at Red Bull Ring during the 2025 Formula One season.",
+  "fastest_lap": "Oscar Piastri",
+  "name": "Austrian Grand Prix",
+  "pole_position": "Lando Norris",
+  "season": 2025,
+  "winner": "Lando Norris"
+},
+{
+  "_id": {
+    "$oid": "6b096b57c824bccf2274153a"
+  },
+  "race_id": 202512,
+  "circuit_id": "GBR",
+  "date": {
+    "$date": "2025-07-06T00:00:00.000Z"
+  },
+  "description": "British Grand Prix took place at Silverstone Circuit during the 2025 Formula One season.",
+  "fastest_lap": "Oscar Piastri",
+  "name": "British Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2025,
+  "winner": "Lando Norris"
+},
+{
+  "_id": {
+    "$oid": "6b096b57c824bccf2274153b"
+  },
+  "race_id": 202513,
+  "circuit_id": "BEL",
+  "date": {
+    "$date": "2025-07-27T00:00:00.000Z"
+  },
+  "description": "Belgian Grand Prix took place at Circuit de Spa-Francorchamps during the 2025 Formula One season.",
+  "fastest_lap": "Andrea Kimi Antonelli",
+  "name": "Belgian Grand Prix",
+  "pole_position": "Lando Norris",
+  "season": 2025,
+  "winner": "Oscar Piastri"
+},
+{
+  "_id": {
+    "$oid": "6b096b58c824bccf2274153c"
+  },
+  "race_id": 202514,
+  "circuit_id": "HUN",
+  "date": {
+    "$date": "2025-08-03T00:00:00.000Z"
+  },
+  "description": "Hungarian Grand Prix took place at Hungaroring during the 2025 Formula One season.",
+  "fastest_lap": "George Russell",
+  "name": "Hungarian Grand Prix",
+  "pole_position": "Charles Leclerc",
+  "season": 2025,
+  "winner": "Lando Norris"
+},
+{
+  "_id": {
+    "$oid": "6b096b58c824bccf2274153d"
+  },
+  "race_id": 202515,
+  "circuit_id": "ZANDVOORT",
+  "date": {
+    "$date": "2025-08-31T00:00:00.000Z"
+  },
+  "description": "Dutch Grand Prix took place at Circuit Park Zandvoort during the 2025 Formula One season.",
+  "fastest_lap": "Oscar Piastri",
+  "name": "Dutch Grand Prix",
+  "pole_position": "Oscar Piastri",
+  "season": 2025,
+  "winner": "Oscar Piastri"
+},
+{
+  "_id": {
+    "$oid": "6b096b58c824bccf2274153e"
+  },
+  "race_id": 202516,
+  "circuit_id": "MONZA",
+  "date": {
+    "$date": "2025-09-07T00:00:00.000Z"
+  },
+  "description": "Italian Grand Prix took place at Autodromo Nazionale di Monza during the 2025 Formula One season.",
+  "fastest_lap": "Lando Norris",
+  "name": "Italian Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2025,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b58c824bccf2274153f"
+  },
+  "race_id": 202517,
+  "circuit_id": "AZE",
+  "date": {
+    "$date": "2025-09-21T00:00:00.000Z"
+  },
+  "description": "Azerbaijan Grand Prix took place at Baku City Circuit during the 2025 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "Azerbaijan Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2025,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b58c824bccf22741540"
+  },
+  "race_id": 202518,
+  "circuit_id": "SIN",
+  "date": {
+    "$date": "2025-10-05T00:00:00.000Z"
+  },
+  "description": "Singapore Grand Prix took place at Marina Bay Street Circuit during the 2025 Formula One season.",
+  "fastest_lap": "Lewis Hamilton",
+  "name": "Singapore Grand Prix",
+  "pole_position": "George Russell",
+  "season": 2025,
+  "winner": "George Russell"
+},
+{
+  "_id": {
+    "$oid": "6b096b58c824bccf22741541"
+  },
+  "race_id": 202519,
+  "circuit_id": "USA",
+  "date": {
+    "$date": "2025-10-19T00:00:00.000Z"
+  },
+  "description": "United States Grand Prix took place at Circuit of the Americas during the 2025 Formula One season.",
+  "fastest_lap": "Andrea Kimi Antonelli",
+  "name": "United States Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2025,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b58c824bccf22741542"
+  },
+  "race_id": 202520,
+  "circuit_id": "MEX",
+  "date": {
+    "$date": "2025-10-26T00:00:00.000Z"
+  },
+  "description": "Mexico City Grand Prix took place at Autódromo Hermanos Rodríguez during the 2025 Formula One season.",
+  "fastest_lap": "George Russell",
+  "name": "Mexico City Grand Prix",
+  "pole_position": "Lando Norris",
+  "season": 2025,
+  "winner": "Lando Norris"
+},
+{
+  "_id": {
+    "$oid": "6b096b58c824bccf22741543"
+  },
+  "race_id": 202521,
+  "circuit_id": "BRA",
+  "date": {
+    "$date": "2025-11-09T00:00:00.000Z"
+  },
+  "description": "São Paulo Grand Prix took place at Autódromo José Carlos Pace during the 2025 Formula One season.",
+  "fastest_lap": "Alexander Albon",
+  "name": "São Paulo Grand Prix",
+  "pole_position": "Lando Norris",
+  "season": 2025,
+  "winner": "Lando Norris"
+},
+{
+  "_id": {
+    "$oid": "6b096b58c824bccf22741544"
+  },
+  "race_id": 202522,
+  "circuit_id": "VEGAS",
+  "date": {
+    "$date": "2025-11-23T00:00:00.000Z"
+  },
+  "description": "Las Vegas Grand Prix took place at Las Vegas Strip Street Circuit during the 2025 Formula One season.",
+  "fastest_lap": "Max Verstappen",
+  "name": "Las Vegas Grand Prix",
+  "pole_position": "Lando Norris",
+  "season": 2025,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b58c824bccf22741545"
+  },
+  "race_id": 202523,
+  "circuit_id": "QAT",
+  "date": {
+    "$date": "2025-11-30T00:00:00.000Z"
+  },
+  "description": "Qatar Grand Prix took place at Lusail International Circuit during the 2025 Formula One season.",
+  "fastest_lap": "Oscar Piastri",
+  "name": "Qatar Grand Prix",
+  "pole_position": "Oscar Piastri",
+  "season": 2025,
+  "winner": "Max Verstappen"
+},
+{
+  "_id": {
+    "$oid": "6b096b58c824bccf22741546"
+  },
+  "race_id": 202524,
+  "circuit_id": "UAE",
+  "date": {
+    "$date": "2025-12-07T00:00:00.000Z"
+  },
+  "description": "Abu Dhabi Grand Prix took place at Yas Marina Circuit during the 2025 Formula One season.",
+  "fastest_lap": "Charles Leclerc",
+  "name": "Abu Dhabi Grand Prix",
+  "pole_position": "Max Verstappen",
+  "season": 2025,
+  "winner": "Max Verstappen"
+}]

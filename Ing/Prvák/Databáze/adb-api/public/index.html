@@ -1,0 +1,321 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University - Courses</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f5;
+            color: #26352f;
+        }
+
+        header {
+            background: #102b22;
+            color: white;
+            padding: 25px 40px;
+        }
+
+        header h1 {
+            margin: 0 0 8px;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 0;
+            color: #c5d7ce;
+            font-size: 14px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        .search-container {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        input {
+            flex: 1;
+            padding: 12px;
+            border: 1px solid #ccd5d0;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        button {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            background: #16845a;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #116c48;
+        }
+
+        button.secondary {
+            background: #dce5df;
+            color: #26352f;
+        }
+
+        button.secondary:hover {
+            background: #cbd8d0;
+        }
+
+        #message {
+            min-height: 22px;
+            margin: 15px 0;
+            color: #52665b;
+            font-size: 14px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        th {
+            background: #dcece3;
+            text-align: left;
+            padding: 13px;
+        }
+
+        td {
+            padding: 13px;
+            border-bottom: 1px solid #e5eae7;
+        }
+
+        tr:hover td {
+            background: #f5faf7;
+        }
+
+        a {
+            color: #16734e;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                padding: 20px;
+            }
+
+            .search-container {
+                flex-wrap: wrap;
+            }
+
+            table {
+                font-size: 12px;
+            }
+
+            th, td {
+                padding: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>University Courses</h1>
+        <p>Browse and search available university courses</p>
+    </header>
+
+    <main>
+
+        <div class="search-container">
+            <input
+                type="text"
+                id="searchBox"
+                placeholder="Search by course name or description..."
+            >
+
+            <button onclick="searchCourses()">Search</button>
+            <button class="secondary" onclick="showAll()">Show all</button>
+        </div>
+        <p>
+            <a href="form.html">+ New course</a>
+        </p>
+        <div id="message">
+            Loading courses...
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Course ID</th>
+                    <th>Name</th>
+                    <th>Credits</th>
+                    <th>Department</th>
+                    <th>Teacher</th>
+                </tr>
+            </thead>
+
+            <tbody id="courseRows">
+            </tbody>
+        </table>
+
+    </main>
+
+    <script>
+        // Show a message on the page
+        function showMessage(text) {
+            document.getElementById("message").textContent = text;
+        }
+
+        // Add a cell to a table row
+        function addCell(row, value) {
+            const cell = document.createElement("td");
+            cell.textContent = value ?? "";
+            row.appendChild(cell);
+        }
+
+        // Display courses in the table
+        function showCourses(courses) {
+            const rows = document.getElementById("courseRows");
+
+            rows.innerHTML = "";
+
+            if (courses.length === 0) {
+                showMessage("No courses found.");
+                return;
+            }
+
+            courses.forEach(course => {
+                const row = document.createElement("tr");
+
+                // Course ID
+                addCell(row, course.course_id);
+
+                // Course name as a link to the Details screen (Tutorial 10)
+                const nameCell = document.createElement("td");
+                const link = document.createElement("a");
+
+                link.textContent = course.name;
+                link.href = "details.html?id=" +
+                    encodeURIComponent(course.course_id);
+
+                nameCell.appendChild(link);
+                row.appendChild(nameCell);
+
+                // Other course fields
+                addCell(row, course.credits);
+                addCell(row, course.department);
+                addCell(row, course.teacher);
+
+                rows.appendChild(row);
+            });
+        }
+
+        // A. Load all courses from the API: GET /courses
+        async function loadCourses() {
+            try {
+                const response = await fetch("/courses");
+
+                if (!response.ok) {
+                    showMessage(
+                        "Could not load courses (status " +
+                        response.status + ")"
+                    );
+                    return;
+                }
+
+                const courses = await response.json();
+
+                showCourses(courses);
+
+                if (courses.length > 0) {
+                    showMessage(courses.length + " courses found");
+                }
+
+            } catch (error) {
+                showMessage(
+                    "The API is not running. Start it with: " +
+                    "node --env-file=.env server.js"
+                );
+            }
+        }
+
+        // B. Search using the MongoDB text index
+        async function searchCourses() {
+            const text = document
+                .getElementById("searchBox")
+                .value.trim();
+
+            if (text === "") {
+                loadCourses();
+                return;
+            }
+
+            try {
+                const response = await fetch(
+                    "/courses/search?query=" +
+                    encodeURIComponent(text)
+                );
+
+                if (!response.ok) {
+                    showMessage(
+                        "Search failed (status " +
+                        response.status + ")"
+                    );
+                    return;
+                }
+
+                const courses = await response.json();
+
+                showCourses(courses);
+
+                if (courses.length > 0) {
+                    showMessage(courses.length + " courses found");
+                }
+
+            } catch (error) {
+                showMessage(
+                    "The API is not running. Start it with: " +
+                    "node --env-file=.env server.js"
+                );
+            }
+        }
+
+        // C. Show all courses and clear the search field
+        function showAll() {
+            document.getElementById("searchBox").value = "";
+            loadCourses();
+        }
+
+        // Search when Enter is pressed
+        document.getElementById("searchBox")
+            .addEventListener("keydown", function(event) {
+                if (event.key === "Enter") {
+                    searchCourses();
+                }
+            });
+
+        // D. Load courses when the page opens
+        loadCourses();
+    </script>
+
+</body>
+</html>

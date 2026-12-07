@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Form</title>
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f5;
+            color: #26352f;
+        }
+
+        header {
+            background: #102b22;
+            color: white;
+            padding: 25px 40px;
+        }
+
+        header h1 { margin: 0 0 8px; }
+        header p { margin: 0; color: #c5d7ce; }
+
+        main {
+            max-width: 700px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        form {
+            background: white;
+            padding: 25px;
+            border-radius: 7px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        label {
+            display: block;
+            margin: 15px 0 6px;
+            font-weight: bold;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #ccd5d0;
+            border-radius: 5px;
+            font: inherit;
+        }
+
+        textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        input:disabled {
+            background: #e9eeeb;
+            color: #66756d;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 22px;
+            background: #16845a;
+            color: white;
+            border: 0;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover { background: #116c48; }
+
+        #errors {
+            color: #b33131;
+            font-size: 14px;
+            margin: 15px 0;
+        }
+
+        #errors ul { padding-left: 20px; }
+
+        a { color: #16734e; }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>University Courses</h1>
+    <p id="subtitle">New course</p>
+</header>
+
+<main>
+
+    <p><a href="index.html">← Back to all courses</a></p>
+
+    <div id="errors"></div>
+
+    <form id="courseForm">
+
+        <label for="course_id">Course ID</label>
+        <input type="text" id="course_id" required>
+
+        <label for="name">Name</label>
+        <input type="text" id="name" required>
+
+        <label for="credits">Credits</label>
+        <input type="number" id="credits" min="1" max="30" required>
+
+        <label for="teacher">Teacher</label>
+        <input type="text" id="teacher">
+
+        <label for="department">Department</label>
+        <input type="text" id="department">
+
+        <label for="description">Description</label>
+        <textarea id="description"></textarea>
+
+        <button type="submit">Save course</button>
+
+    </form>
+
+</main>
+
+<script>
+    // Read the course ID from the address.
+    // If it exists, we are in Edit mode.
+    const id = new URLSearchParams(window.location.search).get("id");
+
+    const form = document.getElementById("courseForm");
+
+    function showErrors(errors) {
+        const container = document.getElementById("errors");
+        container.innerHTML = "";
+
+        if (!errors || errors.length === 0) return;
+
+        const list = document.createElement("ul");
+
+        errors.forEach(message => {
+            const item = document.createElement("li");
+            item.textContent = message;
+            list.appendChild(item);
+        });
+
+        container.appendChild(list);
+    }
+
+    // Fill the form with an existing course
+    function fillForm(course) {
+        document.getElementById("course_id").value = course.course_id;
+        document.getElementById("name").value = course.name;
+        document.getElementById("credits").value = course.credits;
+        document.getElementById("teacher").value = course.teacher || "";
+        document.getElementById("department").value = course.department || "";
+        document.getElementById("description").value = course.description || "";
+    }
+
+    // Read form fields and create a JavaScript object
+    function readForm() {
+        const data = {
+            name: document.getElementById("name").value.trim(),
+            credits: Number(document.getElementById("credits").value),
+            teacher: document.getElementById("teacher").value.trim(),
+            department: document.getElementById("department").value.trim(),
+            description: document.getElementById("description").value.trim()
+        };
+
+        // Course ID is needed only when creating a new course.
+        if (!id) {
+            data.course_id = document.getElementById("course_id").value.trim();
+        }
+
+        return data;
+    }
+
+    // Edit mode: load the existing course
+    async function loadCourseIntoForm() {
+        try {
+            const response = await fetch(
+                "/courses/" + encodeURIComponent(id)
+            );
+
+            if (!response.ok) {
+                showErrors(["Course " + id + " not found (status " + response.status + ")"]);
+                return;
+            }
+
+            const course = await response.json();
+            fillForm(course);
+
+        } catch (error) {
+            console.error(error);
+            showErrors([
+                "The API is not running. Start it with: node --env-file=.env server.js"
+            ]);
+        }
+    }
+
+    // Save: POST for a new course, PUT for an existing course
+    async function saveCourse() {
+        const data = readForm();
+
+        let url = "/courses";
+        let method = "POST";
+
+        if (id) {
+            url = "/courses/" + encodeURIComponent(id);
+            method = "PUT";
+        }
+
+        try {
+            const response = await fetch(url, {
+                method: method,
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(data)
+            });
+
+            const result = await response.json();
+
+            if (!response.ok) {
+                showErrors(result.errors || [result.error || "Request failed"]);
+                return;
+            }
+
+            window.location.href =
+                "details.html?id=" + encodeURIComponent(result.course_id);
+
+        } catch (error) {
+            console.error(error);
+            showErrors([
+                "The API is not running. Start it with: node --env-file=.env server.js"
+            ]);
+        }
+    }
+
+    // Form submit
+    form.addEventListener("submit", event => {
+        event.preventDefault();
+        saveCourse();
+    });
+
+    // Choose New or Edit mode
+    if (id) {
+        document.getElementById("subtitle").textContent = "Edit course";
+
+        document.getElementById("course_id").disabled = true;
+
+        loadCourseIntoForm();
+    } else {
+        document.getElementById("subtitle").textContent = "New course";
+    }
+</script>
+
+</body>
+</html>
